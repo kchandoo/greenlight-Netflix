@@ -1,0 +1,5 @@
+# raw downloads stay on the laptop (the Top 10 file is too large for the class limit)
+raw/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
