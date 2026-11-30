@@ -1,12 +1,15 @@
 # Greenlight: What should Netflix's next original be?
 
-A Plotly Dash dashboard that finds where a country watches a genre heavily but makes little of it,
-then turns the biggest opening into a "pitch card".
+Three Plotly Dash dashboards (tabs) that answer one question:
+
+1. **Find the gap:** where does a country watch a genre heavily but make little of it?
+2. **Will it last?** How many weeks do those titles stay in the Top 10?
+3. **Where else would it play?** Which other markets chart the same titles?
 
 MIS 580C Python project by Kulsum Chandoo. Not affiliated with Netflix.
 
 The code follows the Plotly and Dash patterns from our class notebooks: pandas `groupby` and `melt`;
-`px.choropleth`, `px.bar` and `px.line`; a layout of `html.Div` boxes with inline styles; and
+`px.choropleth`, `px.bar`, `px.line`, `px.scatter` and `px.box`; a layout of `html.Div` boxes with inline styles; and
 `@app.callback` functions that react to `clickData`. The heatmap uses `px.imshow`.
 
 ## Run it
@@ -48,6 +51,13 @@ Open http://127.0.0.1:8050. On Render the start command is `gunicorn app:server`
 - "Movies + TV" weights movies and series equally on the watched side, as the Top 10 gives them equal slots.
 - A country needs at least 20 locally made titles. China has no Netflix Top 10, and Russia is left out
   because Netflix suspended its service there in March 2022.
+
+## Tabs 2 and 3
+
+- **Weeks on chart:** different weeks a title spent in a country's Top 10 during the window (10+ titles needed).
+- **Shared taste:** percent of one market's charting titles in a genre that also charted in another market.
+- **Verdict:** Greenlight needs a positive gap, above-typical staying power and a partner market with its own gap.
+- Titles released near the end of the window show fewer weeks. Shared taste is overlap, not proof of travel.
 
 ## Limits
 
