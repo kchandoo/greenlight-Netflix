@@ -1,12 +1,12 @@
 # Greenlight: What should Netflix's next original be?
 
-Three Plotly Dash dashboards (tabs) that answer one question:
+Three Plotly Dash dashboards that answer one question:
 
-1. **Find the gap:** where does a country watch a genre heavily but make little of it?
+1. **Find the gap:** Where does a country watch a genre heavily but make little of it?
 2. **Will it last?** How many weeks do those titles stay in the Top 10?
 3. **Where else would it play?** Which other markets chart the same titles?
 
-MIS 580C Python project by Kulsum Chandoo, Riya Jassi, Katie Wong, and Brad Loschiavo. Not affiliated with Netflix.
+MIS 580C Python project by Kulsum Chandoo, Riya Jassi, Katie Wong, and Brad Loschiavo
 
 The code follows the Plotly and Dash patterns from our class notebooks: pandas `groupby` and `melt`;
 `px.choropleth`, `px.bar`, `px.line`, `px.scatter` and `px.box`; a layout of `html.Div` boxes with inline styles; and
@@ -42,8 +42,8 @@ Open http://127.0.0.1:8050. On Render the start command is `gunicorn app:server`
 
 ## How the gap is measured
 
-- **Watched:** each genre's share of a country's weekly Top 10 slots.
-- **Made:** each genre's share of the Netflix catalog titles produced in that country.
+- **Watched:** Each genre's share of a country's weekly Top 10 slots.
+- **Made:** Each genre's share of the Netflix catalog titles produced in that country.
 - Each title has **one vote, split evenly across its genres**, so both sides add to 100%.
   (Popular titles carry more genre labels than the average local title. Counting every label in
   full would inflate the watched side.)
@@ -54,8 +54,8 @@ Open http://127.0.0.1:8050. On Render the start command is `gunicorn app:server`
 
 ## Tabs 2 and 3
 
-- **Weeks on chart:** different weeks a title spent in a country's Top 10 during the window (10+ titles needed).
-- **Shared taste:** percent of one market's charting titles in a genre that also charted in another market.
+- **Weeks on chart:** Different weeks a title spent in a country's Top 10 during the window (10+ titles needed).
+- **Shared taste:** Percent of one market's charting titles in a genre that also charted in another market.
 - **Verdict:** Greenlight needs a positive gap, above-typical staying power and a partner market with its own gap.
 - Titles released near the end of the window show fewer weeks. Shared taste is overlap, not proof of travel.
 
