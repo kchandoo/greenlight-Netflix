@@ -1078,7 +1078,8 @@ app.layout = html.Div(
                           f"in another. Both need {MIN_RUNS}+ charting titles."]),
                 html.Div([html.B("Read with care: "), "Top 10 lists show rank, not total viewers. A gap shows "
                           "where demand outruns local supply, not guaranteed success."]),
-                html.Div("Built by Kulsum Chandoo · MIS 580C Python project · Not affiliated with Netflix."),
+                html.Div("Built by Kulsum Chandoo, Riya Jassi, Katie Wong, and Brad Loschiavo · MIS 580C Python "
+                         "project · Not affiliated with Netflix."),
             ],
         ),
     ],

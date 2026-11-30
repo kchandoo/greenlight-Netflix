@@ -6,7 +6,7 @@ Three Plotly Dash dashboards (tabs) that answer one question:
 2. **Will it last?** How many weeks do those titles stay in the Top 10?
 3. **Where else would it play?** Which other markets chart the same titles?
 
-MIS 580C Python project by Kulsum Chandoo. Not affiliated with Netflix.
+MIS 580C Python project by Kulsum Chandoo, Riya Jassi, Katie Wong, and Brad Loschiavo. Not affiliated with Netflix.
 
 The code follows the Plotly and Dash patterns from our class notebooks: pandas `groupby` and `melt`;
 `px.choropleth`, `px.bar`, `px.line`, `px.scatter` and `px.box`; a layout of `html.Div` boxes with inline styles; and
